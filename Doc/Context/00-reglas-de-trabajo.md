@@ -90,4 +90,5 @@ que adjunta el `info.json` con el que las tiendas ven la actualización (ver
    constante, se vuelve a copiar el módulo del repositorio, se devuelve la versión de la tabla `module` y se borran
    `SHOPEAME_UPDATE_INFO` y `SHOPEAME_UPDATE_CHECKED`.
 5. Opcional: pasar el zip de `build.sh` por el Validator de PrestaShop (https://validator.prestashop.com).
-6. Actualizar `Doc/Context`, las páginas de `Doc/User` o `Doc/Dev` afectadas y el XLIFF si cambian textos.
+6. Actualizar `Doc/Context`, las páginas de usuario y de eventos afectadas (están en el plugin Shopeame de
+   FacturaScripts: `facturascripts/Plugins/Shopeame/Doc/User` y `Doc/Dev`) y el XLIFF si cambian textos.

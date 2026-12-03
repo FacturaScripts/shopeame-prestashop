@@ -125,5 +125,5 @@ Para enviar el módulo a Addons se prepararon dos PDF de documentación (`docs/r
 iban dentro del zip y cuya versión comprobaba la acción **Crear Release**), las imágenes de 1200 × 1200 de la ficha y
 los scripts y capturas que los generaban (`Doc/Addons`). Al dejar de publicar en Addons se borraron del repositorio y
 se quitó la comprobación de la acción (ver [decisión 0007](Decisiones/0007-distribucion-desde-github-con-actualizaciones.md)).
-La documentación de uso está en las páginas de `Doc/User`. Si algún día se vuelve a Addons, siguen en el historial de
+La documentación de uso está en las páginas `Doc/User` del plugin Shopeame de FacturaScripts. Si algún día se vuelve a Addons, siguen en el historial de
 git.

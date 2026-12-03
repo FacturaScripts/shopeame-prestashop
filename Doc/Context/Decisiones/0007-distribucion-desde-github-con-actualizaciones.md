@@ -27,7 +27,7 @@ cambiar sin `upgrade/`.
   actualizaciones**.
 - El zip anunciado es el `shopeame.zip` de la etiqueta y tiene que estar en las releases del repositorio.
 - Se borra el material de la ficha de Addons (`Doc/Addons` y los PDF de `docs/`) y la comprobación de la versión de
-  esos PDF en la acción **Crear Release** (el usuario: «Sí, bórralo»). La documentación de uso queda en `Doc/User`.
+  esos PDF en la acción **Crear Release** (el usuario: «Sí, bórralo»). La documentación de uso quedó en `Doc/User` (hoy en el plugin Shopeame de FacturaScripts, ver la decisión 0010).
 
 ## Alternativas descartadas
 

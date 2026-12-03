@@ -111,7 +111,7 @@ Los errores de shopea.me (`erp-offline`, `erp-not-supported`, `erp-error`, `invo
 servidor antiguo...) se traducen en `InvoiceService::errorMessage()` y se anotan en **Parámetros Avanzados** →
 **Registros/Logs** con el pedido como objeto: `Shopeame: the order_invoices event failed for order 7 (HTTP 503):
 erp-offline`, gravedad 2 si shopea.me respondió y 3 si no hubo conexión. La tabla completa está en
-[`Doc/Dev/eventos-que-envia-shopeame-para-prestashop.md`](../Dev/eventos-que-envia-shopeame-para-prestashop.md).
+[`Doc/Dev/eventos-que-envia-shopeame-para-prestashop.md`](../../../facturascripts/Plugins/Shopeame/Doc/Dev/eventos-que-envia-shopeame-para-prestashop.md) del plugin Shopeame.
 
 ## 5.8 Limitación conocida del ERP
 

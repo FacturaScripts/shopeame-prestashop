@@ -154,6 +154,6 @@ Los cambios son solo de formato; después hay que pasar `php -l` y probar la pan
 
 ## Ver también
 
-- [Cómo actualizar el módulo Shopeame en PrestaShop](../User/como-actualizar-el-modulo-shopeame-en-prestashop.md)
-- [Endpoint de vinculación de Shopeame para PrestaShop](endpoint-de-vinculacion-de-shopeame-para-prestashop.md)
-- [Eventos que envía Shopeame para PrestaShop](eventos-que-envia-shopeame-para-prestashop.md)
+- [Cómo actualizar el módulo Shopeame en PrestaShop](https://github.com/FacturaScripts/shopeame/blob/main/Doc/User/como-actualizar-el-modulo-shopeame-en-prestashop.md)
+- [Endpoint de vinculación de Shopeame para PrestaShop](https://github.com/FacturaScripts/shopeame/blob/main/Doc/Dev/endpoint-de-vinculacion-de-shopeame-para-prestashop.md)
+- [Eventos que envía Shopeame para PrestaShop](https://github.com/FacturaScripts/shopeame/blob/main/Doc/Dev/eventos-que-envia-shopeame-para-prestashop.md)
